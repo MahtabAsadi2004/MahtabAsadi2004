@@ -72,7 +72,7 @@ Full Stack Developer — I build complete web experiences, from intuitive fronte
 
 | Project | Description | Stack |
 |---|---|---|
-| [dastyarchi.vira-tec.ir](https://dastyarchi.vira-tec.ir) | Live web project — Dastyarchi platform | Next.js · React |
+<!--| [dastyarchi.vira-tec.ir](https://dastyarchi.vira-tec.ir) | Live web project — Dastyarchi platform | Next.js · React |-->
 | [e-commerce-client](https://github.com/MahtabAsadi2004/e-commerce-client) | Full-featured storefront with cart & checkout | Next.js · React |
 | [e-commerce-strapi-backend](https://github.com/MahtabAsadi2004/e-commerce-strapi-backend) | REST API backend for e-commerce platform | Strapi · Node.js |
 | [Better-Auth-NextJs-TypeScript](https://github.com/MahtabAsadi2004/Better-Auth-NextJs-TypeScript) | Modern authentication system | Next.js · TypeScript |
